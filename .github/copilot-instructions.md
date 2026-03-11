@@ -4,10 +4,10 @@
 
 **AgentSkills** is a unified AI programming workflow skill that dispatches tasks to different AI coding assistants (Codex, OpenCode, Copilot, Cursor Agent, Claude Code). It installs as a Claude Code skill and provides a single `ai` command to route tasks to the appropriate tool.
 
-The only skill in this repo is `skills/workflow/`, which contains:
+The only skill in this repo is `skills/ai-dispatch/`, which contains:
 - `ai.sh` — primary shell entry point (source this to get `ai` as a shell function)
-- `ai-workflow.py` — Python CLI with tmux session management
-- `ai-workflow.sh` — alternative shell implementation
+- `ai-dispatch.py` — Python CLI with tmux session management
+- `ai-dispatch.sh` — alternative shell implementation
 - `examples/` — example algorithm implementations used for testing the skill
 
 ## Testing
@@ -16,7 +16,7 @@ No build step required. Python 3.9+ and `pytest` are the only requirements.
 
 ```bash
 # Run all tests
-cd skills/workflow
+cd skills/ai-dispatch
 python -m pytest examples/ -v
 
 # Run a single test file
